@@ -1,2 +1,2 @@
 # project_work
-this is my level wise html , css ,practise
+this is my first project using html , css , js . 
